@@ -1,5 +1,4 @@
 # DropWatch
-# DropWatch
 
 Catch the price drop.
 
