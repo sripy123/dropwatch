@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DropWatch | Catch the Price Drop</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 25px;
+      text-align: left;
+      font-size: 24px;
+      font-weight: bold;
+      color: #39d98a;
+    }
+
+    main {
+      padding: 80px 20px;
+    }
+
+    h1 {
+      font-size: 48px;
+    }
+
+    p {
+      color: #aab5c5;
+      font-size: 18px;
+    }
+
+    input {
+      padding: 15px;
+      width: 280px;
+      max-width: 80%;
+      border-radius: 8px;
+      border: none;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 15px 22px;
+      background: #39d98a;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>DropWatch.</header>
+
+  <main>
+    <h1>Catch the price drop.</h1>
+
+    <p>Discover deals on technology and gaming products.</p>
+
+    <input id="search" placeholder="Search for a product...">
+
+    <button onclick="searchProduct()">Search</button>
+
+    <p id="message"></p>
+  </main>
+
+  <script>
+    function searchProduct() {
+      const product = document.getElementById("search").value;
+
+      document.getElementById("message").textContent =
+        product ? "We're watching for " + product + "!" :
+        "Enter a product first.";
+    }
+  </script>
+
+</body>
+</html>
